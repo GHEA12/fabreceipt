@@ -1,13 +1,874 @@
 {
   "from": {
-    "block": 76813166,
-    "takenAt": "2026-11-25T04:53:34.603Z",
-    "file": "census-76813166.json"
-  },
-  "to": {
     "block": 76813465,
     "takenAt": "2026-11-25T04:58:02.671Z",
     "file": "census-76813465.json"
   },
-  "events": []
+  "to": {
+    "block": 77779954,
+    "takenAt": "2026-12-06T09:26:19.574Z",
+    "file": "census-77779954.json"
+  },
+  "events": [
+    {
+      "scope": "protocol",
+      "type": "cpu-count-changed",
+      "msg": "Registered processors: 449 -> 492",
+      "field": "factory.cpuCount",
+      "before": 449,
+      "after": 492
+    },
+    {
+      "scope": "processor",
+      "type": "circuits-etched",
+      "msg": "CPU[0] OnlyTestXLayer (0x839bdD6fa7A66416A609A735e11DE5411B98574e): 18 new circuit(s) etched (105 -> 123)",
+      "index": 0,
+      "field": "circuitsEtched",
+      "before": 105,
+      "after": 123
+    },
+    {
+      "scope": "processor",
+      "type": "circuits-etched",
+      "msg": "CPU[2] Xehemoth (0xE0EF4FffD869cBD24b2F83E6d2d83109937E05ff): 2 new circuit(s) etched (26 -> 28)",
+      "index": 2,
+      "field": "circuitsEtched",
+      "before": 26,
+      "after": 28
+    },
+    {
+      "scope": "processor",
+      "type": "transistors-minted",
+      "msg": "CPU[2] Xehemoth (0xE0EF4FffD869cBD24b2F83E6d2d83109937E05ff): transistors minted 182 -> 184 (+2)",
+      "index": 2,
+      "field": "transistors.minted",
+      "before": 182,
+      "after": 184
+    },
+    {
+      "scope": "processor",
+      "type": "circuits-etched",
+      "msg": "CPU[7] okx (0xD11e62a6231c101AdD91A10f6c2B406D2d1f043B): 1 new circuit(s) etched (11 -> 12)",
+      "index": 7,
+      "field": "circuitsEtched",
+      "before": 11,
+      "after": 12
+    },
+    {
+      "scope": "processor",
+      "type": "transistors-minted",
+      "msg": "CPU[7] okx (0xD11e62a6231c101AdD91A10f6c2B406D2d1f043B): transistors minted 33 -> 34 (+1)",
+      "index": 7,
+      "field": "transistors.minted",
+      "before": 33,
+      "after": 34
+    },
+    {
+      "scope": "processor",
+      "type": "circuits-etched",
+      "msg": "CPU[12] Tapeout (0x10Af08Dc3A03076D6E58054392c357bA22873C24): 5 new circuit(s) etched (5 -> 10)",
+      "index": 12,
+      "field": "circuitsEtched",
+      "before": 5,
+      "after": 10
+    },
+    {
+      "scope": "processor",
+      "type": "transistors-minted",
+      "msg": "CPU[12] Tapeout (0x10Af08Dc3A03076D6E58054392c357bA22873C24): transistors minted 25 -> 133 (+108)",
+      "index": 12,
+      "field": "transistors.minted",
+      "before": 25,
+      "after": 133
+    },
+    {
+      "scope": "processor",
+      "type": "circuits-etched",
+      "msg": "CPU[29] My 4004 (0x526B96238cc418d909005e2E2D79e327da4BD0f7): 5 new circuit(s) etched (7 -> 12)",
+      "index": 29,
+      "field": "circuitsEtched",
+      "before": 7,
+      "after": 12
+    },
+    {
+      "scope": "processor",
+      "type": "transistors-minted",
+      "msg": "CPU[29] My 4004 (0x526B96238cc418d909005e2E2D79e327da4BD0f7): transistors minted 308018 -> 308349 (+331)",
+      "index": 29,
+      "field": "transistors.minted",
+      "before": 308018,
+      "after": 308349
+    },
+    {
+      "scope": "processor",
+      "type": "transistors-minted",
+      "msg": "CPU[35] DeWEB (0xba1C6303032DF7aA398c5Cc386F3bdB28b6C5660): transistors minted 201 -> 220 (+19)",
+      "index": 35,
+      "field": "transistors.minted",
+      "before": 201,
+      "after": 220
+    },
+    {
+      "scope": "processor",
+      "type": "circuits-etched",
+      "msg": "CPU[41] secp256k1 (0xEAB9f1FBa310DBFD80Cd2090679C80f155257f88): 1 new circuit(s) etched (15 -> 16)",
+      "index": 41,
+      "field": "circuitsEtched",
+      "before": 15,
+      "after": 16
+    },
+    {
+      "scope": "processor",
+      "type": "circuits-etched",
+      "msg": "CPU[101] Genesis CPU X (0x73153e5fd2Acac604D49d6ca9fea27b750718F22): 12 new circuit(s) etched (8 -> 20)",
+      "index": 101,
+      "field": "circuitsEtched",
+      "before": 8,
+      "after": 20
+    },
+    {
+      "scope": "processor",
+      "type": "transistors-minted",
+      "msg": "CPU[101] Genesis CPU X (0x73153e5fd2Acac604D49d6ca9fea27b750718F22): transistors minted 2530237 -> 2530733 (+496)",
+      "index": 101,
+      "field": "transistors.minted",
+      "before": 2530237,
+      "after": 2530733
+    },
+    {
+      "scope": "processor",
+      "type": "circuits-etched",
+      "msg": "CPU[167] HashPortAI (0x4f3B708af365B8f339Dd35a8985Ffe06c2553400): 2 new circuit(s) etched (49 -> 51)",
+      "index": 167,
+      "field": "circuitsEtched",
+      "before": 49,
+      "after": 51
+    },
+    {
+      "scope": "processor",
+      "type": "transistors-minted",
+      "msg": "CPU[167] HashPortAI (0x4f3B708af365B8f339Dd35a8985Ffe06c2553400): transistors minted 324404 -> 324431 (+27)",
+      "index": 167,
+      "field": "transistors.minted",
+      "before": 324404,
+      "after": 324431
+    },
+    {
+      "scope": "processor",
+      "type": "circuits-etched",
+      "msg": "CPU[180] shangpeng (0x7335a50819d44402e3D5E00239bBB80A13E7308F): 17 new circuit(s) etched (6 -> 23)",
+      "index": 180,
+      "field": "circuitsEtched",
+      "before": 6,
+      "after": 23
+    },
+    {
+      "scope": "processor",
+      "type": "transistors-minted",
+      "msg": "CPU[180] shangpeng (0x7335a50819d44402e3D5E00239bBB80A13E7308F): transistors minted 9112020100010410 -> 9112020100011952 (+1542)",
+      "index": 180,
+      "field": "transistors.minted",
+      "before": 9112020100010410,
+      "after": 9112020100011952
+    },
+    {
+      "scope": "processor",
+      "type": "circuits-etched",
+      "msg": "CPU[206] OKspace (0xB00f10BB4b2f32c561BF90e205e543d0a2395971): 5 new circuit(s) etched (6 -> 11)",
+      "index": 206,
+      "field": "circuitsEtched",
+      "before": 6,
+      "after": 11
+    },
+    {
+      "scope": "processor",
+      "type": "transistors-minted",
+      "msg": "CPU[206] OKspace (0xB00f10BB4b2f32c561BF90e205e543d0a2395971): transistors minted 9781 -> 11560 (+1779)",
+      "index": 206,
+      "field": "transistors.minted",
+      "before": 9781,
+      "after": 11560
+    },
+    {
+      "scope": "processor",
+      "type": "circuits-etched",
+      "msg": "CPU[212] LoteGate (0xAa13ae45b0B2D52f210Ad7Ef12997113a0ebAF21): 1 new circuit(s) etched (5 -> 6)",
+      "index": 212,
+      "field": "circuitsEtched",
+      "before": 5,
+      "after": 6
+    },
+    {
+      "scope": "processor",
+      "type": "transistors-minted",
+      "msg": "CPU[212] LoteGate (0xAa13ae45b0B2D52f210Ad7Ef12997113a0ebAF21): transistors minted 2200330798 -> 2200330800 (+2)",
+      "index": 212,
+      "field": "transistors.minted",
+      "before": 2200330798,
+      "after": 2200330800
+    },
+    {
+      "scope": "processor",
+      "type": "first-etch",
+      "msg": "CPU[215] ICAT-Flame Chip (0x244fA5B479096A8f3493b3Dbb9122b7DB18D15c8): 7 new circuit(s) etched (0 -> 7) — FIRST ETCH",
+      "index": 215,
+      "field": "circuitsEtched",
+      "before": 0,
+      "after": 7
+    },
+    {
+      "scope": "processor",
+      "type": "transistors-minted",
+      "msg": "CPU[215] ICAT-Flame Chip (0x244fA5B479096A8f3493b3Dbb9122b7DB18D15c8): transistors minted 0 -> 1435 (+1435)",
+      "index": 215,
+      "field": "transistors.minted",
+      "before": 0,
+      "after": 1435
+    },
+    {
+      "scope": "processor",
+      "type": "circuits-etched",
+      "msg": "CPU[222] 9898 (0x60918C204F3c94630D3D793738Fc36293c8405D6): 1 new circuit(s) etched (1022 -> 1023)",
+      "index": 222,
+      "field": "circuitsEtched",
+      "before": 1022,
+      "after": 1023
+    },
+    {
+      "scope": "processor",
+      "type": "transistors-minted",
+      "msg": "CPU[222] 9898 (0x60918C204F3c94630D3D793738Fc36293c8405D6): transistors minted 16511 -> 16537 (+26)",
+      "index": 222,
+      "field": "transistors.minted",
+      "before": 16511,
+      "after": 16537
+    },
+    {
+      "scope": "processor",
+      "type": "circuits-etched",
+      "msg": "CPU[224] RuleChip (0xDa659F36172E644424D4C009BdCEC23818F0a2F9): 3 new circuit(s) etched (4 -> 7)",
+      "index": 224,
+      "field": "circuitsEtched",
+      "before": 4,
+      "after": 7
+    },
+    {
+      "scope": "processor",
+      "type": "transistors-minted",
+      "msg": "CPU[224] RuleChip (0xDa659F36172E644424D4C009BdCEC23818F0a2F9): transistors minted 481103 -> 481160 (+57)",
+      "index": 224,
+      "field": "transistors.minted",
+      "before": 481103,
+      "after": 481160
+    },
+    {
+      "scope": "processor",
+      "type": "circuits-etched",
+      "msg": "CPU[265] TAPELIQUID (0x69F663931209096037474d7C20402232E5C762cA): 17 new circuit(s) etched (1405 -> 1422)",
+      "index": 265,
+      "field": "circuitsEtched",
+      "before": 1405,
+      "after": 1422
+    },
+    {
+      "scope": "processor",
+      "type": "circuits-etched",
+      "msg": "CPU[272] OrderGuard (0x57F319CF056F72F48cF1dbb670F2A3DB007Aa355): 16 new circuit(s) etched (28 -> 44)",
+      "index": 272,
+      "field": "circuitsEtched",
+      "before": 28,
+      "after": 44
+    },
+    {
+      "scope": "processor",
+      "type": "transistors-minted",
+      "msg": "CPU[272] OrderGuard (0x57F319CF056F72F48cF1dbb670F2A3DB007Aa355): transistors minted 997 -> 2659 (+1662)",
+      "index": 272,
+      "field": "transistors.minted",
+      "before": 997,
+      "after": 2659
+    },
+    {
+      "scope": "processor",
+      "type": "circuits-etched",
+      "msg": "CPU[301] OpenGate (0x12FA3aF78B22E9AC3f0afc5D2bf907601a1cA725): 1 new circuit(s) etched (1 -> 2)",
+      "index": 301,
+      "field": "circuitsEtched",
+      "before": 1,
+      "after": 2
+    },
+    {
+      "scope": "processor",
+      "type": "transistors-minted",
+      "msg": "CPU[301] OpenGate (0x12FA3aF78B22E9AC3f0afc5D2bf907601a1cA725): transistors minted 40 -> 70 (+30)",
+      "index": 301,
+      "field": "transistors.minted",
+      "before": 40,
+      "after": 70
+    },
+    {
+      "scope": "processor",
+      "type": "circuits-etched",
+      "msg": "CPU[323] FAB-Genisis (0x87BFCa3494Aa228fF589ab9B642143A5e8c8F9a6): 52 new circuit(s) etched (7160 -> 7212)",
+      "index": 323,
+      "field": "circuitsEtched",
+      "before": 7160,
+      "after": 7212
+    },
+    {
+      "scope": "processor",
+      "type": "circuits-etched",
+      "msg": "CPU[344] testtheWho (0x5FE2caeccED2f8c31Ef73BbB0f0cee03F9bEd279): 1 new circuit(s) etched (4 -> 5)",
+      "index": 344,
+      "field": "circuitsEtched",
+      "before": 4,
+      "after": 5
+    },
+    {
+      "scope": "processor",
+      "type": "transistors-minted",
+      "msg": "CPU[344] testtheWho (0x5FE2caeccED2f8c31Ef73BbB0f0cee03F9bEd279): transistors minted 49 -> 50 (+1)",
+      "index": 344,
+      "field": "transistors.minted",
+      "before": 49,
+      "after": 50
+    },
+    {
+      "scope": "processor",
+      "type": "circuits-etched",
+      "msg": "CPU[382] Tape Pool Policy (0xdc76f123838b5398A173D215a2c8338Ad189C9a8): 1 new circuit(s) etched (1 -> 2)",
+      "index": 382,
+      "field": "circuitsEtched",
+      "before": 1,
+      "after": 2
+    },
+    {
+      "scope": "processor",
+      "type": "transistors-minted",
+      "msg": "CPU[382] Tape Pool Policy (0xdc76f123838b5398A173D215a2c8338Ad189C9a8): transistors minted 44 -> 615 (+571)",
+      "index": 382,
+      "field": "transistors.minted",
+      "before": 44,
+      "after": 615
+    },
+    {
+      "scope": "processor",
+      "type": "circuits-etched",
+      "msg": "CPU[396] Fizzl (0x632910a79EeE7fA99e99695510aA95dDee6ef771): 2 new circuit(s) etched (1 -> 3)",
+      "index": 396,
+      "field": "circuitsEtched",
+      "before": 1,
+      "after": 3
+    },
+    {
+      "scope": "processor",
+      "type": "transistors-minted",
+      "msg": "CPU[396] Fizzl (0x632910a79EeE7fA99e99695510aA95dDee6ef771): transistors minted 1 -> 719 (+718)",
+      "index": 396,
+      "field": "transistors.minted",
+      "before": 1,
+      "after": 719
+    },
+    {
+      "scope": "processor",
+      "type": "circuits-etched",
+      "msg": "CPU[399] Tapeideals (0xBc64d6cd3DCecf9e6657Ed50577a2908d9681e2d): 1 new circuit(s) etched (1 -> 2)",
+      "index": 399,
+      "field": "circuitsEtched",
+      "before": 1,
+      "after": 2
+    },
+    {
+      "scope": "processor",
+      "type": "circuits-etched",
+      "msg": "CPU[409] TapeFun (0x39E44DbA62811E87fDe122CA4d6c082568a384D0): 4 new circuit(s) etched (8 -> 12)",
+      "index": 409,
+      "field": "circuitsEtched",
+      "before": 8,
+      "after": 12
+    },
+    {
+      "scope": "processor",
+      "type": "transistors-minted",
+      "msg": "CPU[409] TapeFun (0x39E44DbA62811E87fDe122CA4d6c082568a384D0): transistors minted 370 -> 721 (+351)",
+      "index": 409,
+      "field": "transistors.minted",
+      "before": 370,
+      "after": 721
+    },
+    {
+      "scope": "processor",
+      "type": "circuits-etched",
+      "msg": "CPU[410] TapeReel (0x423446EEFAa885B804C7bD9B0bdD130cE2Ee00B5): 5 new circuit(s) etched (1 -> 6)",
+      "index": 410,
+      "field": "circuitsEtched",
+      "before": 1,
+      "after": 6
+    },
+    {
+      "scope": "processor",
+      "type": "transistors-minted",
+      "msg": "CPU[410] TapeReel (0x423446EEFAa885B804C7bD9B0bdD130cE2Ee00B5): transistors minted 163 -> 581 (+418)",
+      "index": 410,
+      "field": "transistors.minted",
+      "before": 163,
+      "after": 581
+    },
+    {
+      "scope": "processor",
+      "type": "circuits-etched",
+      "msg": "CPU[417] Sillu (0x99081e1D0CE916Cd5b2c53e769DFC3B000BFE9A4): 1 new circuit(s) etched (19 -> 20)",
+      "index": 417,
+      "field": "circuitsEtched",
+      "before": 19,
+      "after": 20
+    },
+    {
+      "scope": "processor",
+      "type": "transistors-minted",
+      "msg": "CPU[417] Sillu (0x99081e1D0CE916Cd5b2c53e769DFC3B000BFE9A4): transistors minted 281 -> 282 (+1)",
+      "index": 417,
+      "field": "transistors.minted",
+      "before": 281,
+      "after": 282
+    },
+    {
+      "scope": "processor",
+      "type": "circuits-etched",
+      "msg": "CPU[419] Lingxi (0xf70d324Da8C1C4Cb0dE3FF147E53E7E9db543c4e): 3 new circuit(s) etched (23 -> 26)",
+      "index": 419,
+      "field": "circuitsEtched",
+      "before": 23,
+      "after": 26
+    },
+    {
+      "scope": "processor",
+      "type": "transistors-minted",
+      "msg": "CPU[419] Lingxi (0xf70d324Da8C1C4Cb0dE3FF147E53E7E9db543c4e): transistors minted 66000 -> 68741 (+2741)",
+      "index": 419,
+      "field": "transistors.minted",
+      "before": 66000,
+      "after": 68741
+    },
+    {
+      "scope": "processor",
+      "type": "circuits-etched",
+      "msg": "CPU[423] Forkcast (0x0f096F9669b082Df098Db16157Aeb848BD59d504): 4 new circuit(s) etched (4 -> 8)",
+      "index": 423,
+      "field": "circuitsEtched",
+      "before": 4,
+      "after": 8
+    },
+    {
+      "scope": "processor",
+      "type": "transistors-minted",
+      "msg": "CPU[423] Forkcast (0x0f096F9669b082Df098Db16157Aeb848BD59d504): transistors minted 815 -> 17201 (+16386)",
+      "index": 423,
+      "field": "transistors.minted",
+      "before": 815,
+      "after": 17201
+    },
+    {
+      "scope": "processor",
+      "type": "circuits-etched",
+      "msg": "CPU[425] Payproof (0x1900801e311184063b9d9C119C9D98AA4950E12c): 1 new circuit(s) etched (16 -> 17)",
+      "index": 425,
+      "field": "circuitsEtched",
+      "before": 16,
+      "after": 17
+    },
+    {
+      "scope": "processor",
+      "type": "circuits-etched",
+      "msg": "CPU[426] Cada Caso (0x804F00c9FDecBF32C38a73D6b304617D292DcE0f): 21 new circuit(s) etched (23 -> 44)",
+      "index": 426,
+      "field": "circuitsEtched",
+      "before": 23,
+      "after": 44
+    },
+    {
+      "scope": "processor",
+      "type": "transistors-minted",
+      "msg": "CPU[426] Cada Caso (0x804F00c9FDecBF32C38a73D6b304617D292DcE0f): transistors minted 1522 -> 3163 (+1641)",
+      "index": 426,
+      "field": "transistors.minted",
+      "before": 1522,
+      "after": 3163
+    },
+    {
+      "scope": "processor",
+      "type": "circuits-etched",
+      "msg": "CPU[430] TapeFly (0x484f232CdDF96E57F40527D947cbB67eb99F5AB8): 3 new circuit(s) etched (16 -> 19)",
+      "index": 430,
+      "field": "circuitsEtched",
+      "before": 16,
+      "after": 19
+    },
+    {
+      "scope": "processor",
+      "type": "transistors-minted",
+      "msg": "CPU[430] TapeFly (0x484f232CdDF96E57F40527D947cbB67eb99F5AB8): transistors minted 488 -> 904 (+416)",
+      "index": 430,
+      "field": "transistors.minted",
+      "before": 488,
+      "after": 904
+    },
+    {
+      "scope": "processor",
+      "type": "circuits-etched",
+      "msg": "CPU[432] Deweb Desk (0x646B3c54EF46dc432025367e923610479f3e78f7): 66 new circuit(s) etched (1 -> 67)",
+      "index": 432,
+      "field": "circuitsEtched",
+      "before": 1,
+      "after": 67
+    },
+    {
+      "scope": "processor",
+      "type": "transistors-minted",
+      "msg": "CPU[432] Deweb Desk (0x646B3c54EF46dc432025367e923610479f3e78f7): transistors minted 53 -> 212 (+159)",
+      "index": 432,
+      "field": "transistors.minted",
+      "before": 53,
+      "after": 212
+    },
+    {
+      "scope": "processor",
+      "type": "circuits-etched",
+      "msg": "CPU[436] Stamp (0xCc42b53B967F341534F285010F4ffF67107B958a): 4 new circuit(s) etched (6 -> 10)",
+      "index": 436,
+      "field": "circuitsEtched",
+      "before": 6,
+      "after": 10
+    },
+    {
+      "scope": "processor",
+      "type": "transistors-minted",
+      "msg": "CPU[436] Stamp (0xCc42b53B967F341534F285010F4ffF67107B958a): transistors minted 721 -> 859 (+138)",
+      "index": 436,
+      "field": "transistors.minted",
+      "before": 721,
+      "after": 859
+    },
+    {
+      "scope": "processor",
+      "type": "circuits-etched",
+      "msg": "CPU[437] Pago (0xDd6BB6fbda8ee867EF838bbE56ebA7d1EcC2c2f4): 1 new circuit(s) etched (1 -> 2)",
+      "index": 437,
+      "field": "circuitsEtched",
+      "before": 1,
+      "after": 2
+    },
+    {
+      "scope": "processor",
+      "type": "transistors-minted",
+      "msg": "CPU[437] Pago (0xDd6BB6fbda8ee867EF838bbE56ebA7d1EcC2c2f4): transistors minted 104 -> 120 (+16)",
+      "index": 437,
+      "field": "transistors.minted",
+      "before": 104,
+      "after": 120
+    },
+    {
+      "scope": "processor",
+      "type": "circuits-etched",
+      "msg": "CPU[439] Buoy (0x2AADaaab1Fc7881374B1Fc20229d8Fb00AeFa581): 2 new circuit(s) etched (8 -> 10)",
+      "index": 439,
+      "field": "circuitsEtched",
+      "before": 8,
+      "after": 10
+    },
+    {
+      "scope": "processor",
+      "type": "transistors-minted",
+      "msg": "CPU[439] Buoy (0x2AADaaab1Fc7881374B1Fc20229d8Fb00AeFa581): transistors minted 1443 -> 1473 (+30)",
+      "index": 439,
+      "field": "transistors.minted",
+      "before": 1443,
+      "after": 1473
+    },
+    {
+      "scope": "processor",
+      "type": "circuits-etched",
+      "msg": "CPU[440] Atropyle (0x523db7bacD35a6EFc384367D66AEC1CBA07a4A05): 1 new circuit(s) etched (3 -> 4)",
+      "index": 440,
+      "field": "circuitsEtched",
+      "before": 3,
+      "after": 4
+    },
+    {
+      "scope": "processor",
+      "type": "transistors-minted",
+      "msg": "CPU[440] Atropyle (0x523db7bacD35a6EFc384367D66AEC1CBA07a4A05): transistors minted 158 -> 159 (+1)",
+      "index": 440,
+      "field": "transistors.minted",
+      "before": 158,
+      "after": 159
+    },
+    {
+      "scope": "processor",
+      "type": "circuits-etched",
+      "msg": "CPU[445] Fundry (0x80bf3Aa74171b3711b5946D9F39b84F464B4CC0B): 2 new circuit(s) etched (10 -> 12)",
+      "index": 445,
+      "field": "circuitsEtched",
+      "before": 10,
+      "after": 12
+    },
+    {
+      "scope": "processor",
+      "type": "new-processor",
+      "msg": "CPU[449] Gris (0x06Ba166258a89a26801C57193c4c3bb21bBeaCDb): NEW processor registered",
+      "index": 449
+    },
+    {
+      "scope": "processor",
+      "type": "new-processor",
+      "msg": "CPU[450] FlapOut Brains (0x3219771F4934e4B93e06F971fB491B3b472Ef089): NEW processor registered",
+      "index": 450
+    },
+    {
+      "scope": "processor",
+      "type": "new-processor",
+      "msg": "CPU[451] Certified by Circuit (0x5A0E4F5936C6E4d9ce617C81e7e53F5a2d2104Fd): NEW processor registered",
+      "index": 451
+    },
+    {
+      "scope": "processor",
+      "type": "new-processor",
+      "msg": "CPU[452] Certified by Circuit (0x9022b84BAaD1e227433Cb0Df32Bc70D2d9c8873b): NEW processor registered",
+      "index": 452
+    },
+    {
+      "scope": "processor",
+      "type": "new-processor",
+      "msg": "CPU[453] ExitProof Guard (0x215a67c3495BdAAaA9D7294399c9635582d6FfcB): NEW processor registered",
+      "index": 453
+    },
+    {
+      "scope": "processor",
+      "type": "new-processor",
+      "msg": "CPU[454] DeSpell Pool Judgment (0x3A49E01c0080FF9F99B5Df164e7ac27941836603): NEW processor registered",
+      "index": 454
+    },
+    {
+      "scope": "processor",
+      "type": "new-processor",
+      "msg": "CPU[455] TapeFly Research (0xDFd3A2BB3a0B8bCDEBCD2230671c0af335b6A322): NEW processor registered",
+      "index": 455
+    },
+    {
+      "scope": "processor",
+      "type": "new-processor",
+      "msg": "CPU[456] Lucky (0x6Eac4d5CA7fC219bFeaa3770B8A1df640130bDD3): NEW processor registered",
+      "index": 456
+    },
+    {
+      "scope": "processor",
+      "type": "new-processor",
+      "msg": "CPU[457] testd90E (0xdf516349D0bE42A49De66F7B343867b2808585F9): NEW processor registered",
+      "index": 457
+    },
+    {
+      "scope": "processor",
+      "type": "new-processor",
+      "msg": "CPU[458] TapeVeil (0xC918A6B688494CaAE83DAeDE5EA0B643EfABF1fd): NEW processor registered",
+      "index": 458
+    },
+    {
+      "scope": "processor",
+      "type": "new-processor",
+      "msg": "CPU[459] Tape3in1 (0x9BD1D2F2e43509B4CfB054dF5456792291BD98a4): NEW processor registered",
+      "index": 459
+    },
+    {
+      "scope": "processor",
+      "type": "new-processor",
+      "msg": "CPU[460] youtape (0xc97aC85B6364B3b20101E4dF198FEEDf648183fC): NEW processor registered",
+      "index": 460
+    },
+    {
+      "scope": "processor",
+      "type": "new-processor",
+      "msg": "CPU[461] CircuitWill (0x099004AAf7142FB7AD849C4714Cf943583Bca773): NEW processor registered",
+      "index": 461
+    },
+    {
+      "scope": "processor",
+      "type": "new-processor",
+      "msg": "CPU[462] TapeBounty CPU (0xC82703588168CbBFBAdf53044FA74284a071919e): NEW processor registered",
+      "index": 462
+    },
+    {
+      "scope": "processor",
+      "type": "new-processor",
+      "msg": "CPU[463] testa39a (0x2e9Cf41782e094Eb954f59cB0F3713C5f5fDF611): NEW processor registered",
+      "index": 463
+    },
+    {
+      "scope": "processor",
+      "type": "new-processor",
+      "msg": "CPU[464] HATCHIP Chips (0xC24719a7F476898a72080B03aB77FF609114f8b5): NEW processor registered",
+      "index": 464
+    },
+    {
+      "scope": "processor",
+      "type": "new-processor",
+      "msg": "CPU[465] Chess Arena (0x35C6EcB626f32663Ad3B11d4312cec17e6b854A6): NEW processor registered",
+      "index": 465
+    },
+    {
+      "scope": "processor",
+      "type": "new-processor",
+      "msg": "CPU[466] Darwin (0xe438C515597A446F305Ce52D5AA240CA00db2143): NEW processor registered",
+      "index": 466
+    },
+    {
+      "scope": "processor",
+      "type": "new-processor",
+      "msg": "CPU[467] Sirocco (0xF85aC9B76E5053Ec092935FA3EADA6eB09b46578): NEW processor registered",
+      "index": 467
+    },
+    {
+      "scope": "processor",
+      "type": "new-processor",
+      "msg": "CPU[468] Latchkey Policy (0x7063174C5e69badD8B98B9dEc2a538cfFbaC4C7a): NEW processor registered",
+      "index": 468
+    },
+    {
+      "scope": "processor",
+      "type": "new-processor",
+      "msg": "CPU[469] TapeID (0xbA2Bdac7D42d1B141Cf43e8b5D0A9ffB19fc91C0): NEW processor registered",
+      "index": 469
+    },
+    {
+      "scope": "processor",
+      "type": "new-processor",
+      "msg": "CPU[470] Two-Factor Gate (0x9515C120004Bd435361F9e179247656EF3c19f8E): NEW processor registered",
+      "index": 470
+    },
+    {
+      "scope": "processor",
+      "type": "new-processor",
+      "msg": "CPU[471] TapeVeil (0x9B16D890Db307403a432cB5357C57B70A886a6c5): NEW processor registered",
+      "index": 471
+    },
+    {
+      "scope": "processor",
+      "type": "new-processor",
+      "msg": "CPU[472] Delve Foundry (0x8F263D4f4Dd95432132b6062fbEa89a01464425e): NEW processor registered",
+      "index": 472
+    },
+    {
+      "scope": "processor",
+      "type": "new-processor",
+      "msg": "CPU[473] AdPact (0x82a4E3c07FA0a95AACA99C2296986416dbE08f17): NEW processor registered",
+      "index": 473
+    },
+    {
+      "scope": "processor",
+      "type": "new-processor",
+      "msg": "CPU[474] TapeEarn (0xDd3F87Ef37e0CA4f04431eB70D8Ecb9227f4e82f): NEW processor registered",
+      "index": 474
+    },
+    {
+      "scope": "processor",
+      "type": "new-processor",
+      "msg": "CPU[475] Luckwire (0x4Cf4eDeA8d17635dE3289AfE6D32E884Cea93937): NEW processor registered",
+      "index": 475
+    },
+    {
+      "scope": "processor",
+      "type": "new-processor",
+      "msg": "CPU[476] TapeGate (0xB57A16b229594393D6aed95FD3279442c470De8d): NEW processor registered",
+      "index": 476
+    },
+    {
+      "scope": "processor",
+      "type": "new-processor",
+      "msg": "CPU[477] testd331 (0x9895e95819aC9f2F17cE8c646BA0E1081E4E677A): NEW processor registered",
+      "index": 477
+    },
+    {
+      "scope": "processor",
+      "type": "new-processor",
+      "msg": "CPU[478] Xing (0x5817B9CD1c6Bff45934f4C184734be5d95e20E5A): NEW processor registered",
+      "index": 478
+    },
+    {
+      "scope": "processor",
+      "type": "new-processor",
+      "msg": "CPU[479] AgentLock (0x8d574785BF20248F6343ADa7E651f798Cd7d98a1): NEW processor registered",
+      "index": 479
+    },
+    {
+      "scope": "processor",
+      "type": "new-processor",
+      "msg": "CPU[480] Leash Policy (0x751De312a6B3731e4FAECDa8a2d631c91a6673FD): NEW processor registered",
+      "index": 480
+    },
+    {
+      "scope": "processor",
+      "type": "new-processor",
+      "msg": "CPU[481] ANNEAL (0x40Da653a117849622de158a74a3D9DFD27C66E4a): NEW processor registered",
+      "index": 481
+    },
+    {
+      "scope": "processor",
+      "type": "new-processor",
+      "msg": "CPU[482] Tape6502 (0x7fB561c16E62D0135E366E2A0e38351979AF1b0d): NEW processor registered",
+      "index": 482
+    },
+    {
+      "scope": "processor",
+      "type": "new-processor",
+      "msg": "CPU[483] TapeLaunch Container (0x6abE25E14FF2065aca6De6B6Cb8c6b3FA877B3DA): NEW processor registered",
+      "index": 483
+    },
+    {
+      "scope": "processor",
+      "type": "new-processor",
+      "msg": "CPU[484] CircuitPolicy Gates (0xbDc0449eeEc58b4B3eA4Cc29BF1D2e232187Fbef): NEW processor registered",
+      "index": 484
+    },
+    {
+      "scope": "processor",
+      "type": "new-processor",
+      "msg": "CPU[485] TapeLock Guardian (0x1a8E0b1faB1C26a858566b16547360d3D7852263): NEW processor registered",
+      "index": 485
+    },
+    {
+      "scope": "processor",
+      "type": "new-processor",
+      "msg": "CPU[486] Payguard Circuits (0xDf4C2852925495Ae4Ce86e30e3634b0107A20bBa): NEW processor registered",
+      "index": 486
+    },
+    {
+      "scope": "processor",
+      "type": "new-processor",
+      "msg": "CPU[487] HiLo on Tape (0x2e69c64F7F19293F407798ceE34D4C47964A5722): NEW processor registered",
+      "index": 487
+    },
+    {
+      "scope": "processor",
+      "type": "new-processor",
+      "msg": "CPU[488] HiLo on Tape (0x0adA09a03FE224348615a8D8aD3c71860298D71f): NEW processor registered",
+      "index": 488
+    },
+    {
+      "scope": "processor",
+      "type": "new-processor",
+      "msg": "CPU[489] LawChip (0xc29D42b1Fc443491AB4f8C7006C8552aC767B2a8): NEW processor registered",
+      "index": 489
+    },
+    {
+      "scope": "processor",
+      "type": "new-processor",
+      "msg": "CPU[490] Hop (0x97eF916F5787B5577fE7Fb874c291694d20f3A8D): NEW processor registered",
+      "index": 490
+    },
+    {
+      "scope": "processor",
+      "type": "new-processor",
+      "msg": "CPU[491] DECAP (0x4FEF0Bf92732Fb3b8EcD87b6BeB786a8E9BD3155): NEW processor registered",
+      "index": 491
+    }
+  ]
 }
