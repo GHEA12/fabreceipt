@@ -3,8 +3,8 @@
   "version": 2,
   "chain": "X Layer mainnet",
   "chainId": 196,
-  "block": 76813465,
-  "takenAt": "2026-11-25T04:58:02.671Z",
+  "block": 77779954,
+  "takenAt": "2026-12-06T09:26:19.574Z",
   "factory": {
     "label": "TapeOut CPU factory",
     "address": "0x1f09daefa827f02cbb40967cc91b259763760761",
@@ -13,7 +13,7 @@
     "admin": null,
     "beacon": null,
     "implementationCodeBytes": 9376,
-    "cpuCount": 449,
+    "cpuCount": 492,
     "deployFeeWei": "10000000",
     "protocolFeeRaw": "1000000",
     "protocolWallet": "0x571d447f4f24688eC35Ccf07f1D6993655F6aF15",
@@ -45,14 +45,14 @@
     }
   },
   "stats": {
-    "cpuCount": 449,
-    "read": 449,
-    "totalCircuitsEtched": 12202,
-    "totalTransistorsMinted": 9114038363086500,
-    "processorsWithCircuits": 332,
-    "processorsNeverEtched": 117,
-    "processorsSoldOut": 52,
-    "processorsFreeMint": 66
+    "cpuCount": 492,
+    "read": 492,
+    "totalCircuitsEtched": 12610,
+    "totalTransistorsMinted": 9115038363285460,
+    "processorsWithCircuits": 371,
+    "processorsNeverEtched": 121,
+    "processorsSoldOut": 56,
+    "processorsFreeMint": 89
   },
   "errors": [],
   "processors": [
@@ -66,7 +66,7 @@
       "beacon": "0xf70d1ed4f62CF3780157B0b421b7E2F45bD0991C",
       "implementation": "0x977f217887E085D298Cb3819cDAD5A0ee35F29B2",
       "codeBytes": 295,
-      "circuitsEtched": 105,
+      "circuitsEtched": 123,
       "transistors": {
         "contract": "0xbe0eeE424C49d44592e4D498740F5B031Ef8e26D",
         "mintPriceWei": "0",
@@ -106,12 +106,12 @@
       "beacon": "0xf70d1ed4f62CF3780157B0b421b7E2F45bD0991C",
       "implementation": "0x977f217887E085D298Cb3819cDAD5A0ee35F29B2",
       "codeBytes": 295,
-      "circuitsEtched": 26,
+      "circuitsEtched": 28,
       "transistors": {
         "contract": "0xe9a171b6CB5bCE21A9E433A255533d33d82e977f",
         "mintPriceWei": "10000000000000000",
         "mintPriceOKB": "0.01",
-        "minted": 182,
+        "minted": 184,
         "supplyCap": 100000,
         "soldOut": false
       }
@@ -206,12 +206,12 @@
       "beacon": "0xf70d1ed4f62CF3780157B0b421b7E2F45bD0991C",
       "implementation": "0x977f217887E085D298Cb3819cDAD5A0ee35F29B2",
       "codeBytes": 295,
-      "circuitsEtched": 11,
+      "circuitsEtched": 12,
       "transistors": {
         "contract": "0xa62B6400eeE99e2375f2eE3ACEA9eB17aD8157a7",
         "mintPriceWei": "660000000000000",
         "mintPriceOKB": "0.00066",
-        "minted": 33,
+        "minted": 34,
         "supplyCap": 100000,
         "soldOut": false
       }
@@ -306,12 +306,12 @@
       "beacon": "0xf70d1ed4f62CF3780157B0b421b7E2F45bD0991C",
       "implementation": "0x977f217887E085D298Cb3819cDAD5A0ee35F29B2",
       "codeBytes": 295,
-      "circuitsEtched": 5,
+      "circuitsEtched": 10,
       "transistors": {
         "contract": "0xE4D868fa888A4B7E2Ca61877C250d23Cd53A807c",
         "mintPriceWei": "10000000000000",
         "mintPriceOKB": "0.00001",
-        "minted": 25,
+        "minted": 133,
         "supplyCap": 1000000,
         "soldOut": false
       }
@@ -646,12 +646,12 @@
       "beacon": "0xf70d1ed4f62CF3780157B0b421b7E2F45bD0991C",
       "implementation": "0x977f217887E085D298Cb3819cDAD5A0ee35F29B2",
       "codeBytes": 295,
-      "circuitsEtched": 7,
+      "circuitsEtched": 12,
       "transistors": {
         "contract": "0x6EebdE07ef73767A2a51B9eDae908685EDC94334",
         "mintPriceWei": "66000000000000",
         "mintPriceOKB": "0.000066",
-        "minted": 308018,
+        "minted": 308349,
         "supplyCap": 1000000,
         "soldOut": false
       }
@@ -771,7 +771,7 @@
         "contract": "0x23dB1b22b916365FF134A9eB2377B31140E63b3e",
         "mintPriceWei": "66000000000000",
         "mintPriceOKB": "0.000066",
-        "minted": 201,
+        "minted": 220,
         "supplyCap": 100000,
         "soldOut": false
       }
@@ -886,7 +886,7 @@
       "beacon": "0xf70d1ed4f62CF3780157B0b421b7E2F45bD0991C",
       "implementation": "0x977f217887E085D298Cb3819cDAD5A0ee35F29B2",
       "codeBytes": 295,
-      "circuitsEtched": 15,
+      "circuitsEtched": 16,
       "transistors": {
         "contract": "0xa38E1D0F3d8E824b565d97171F3A767D934Fd820",
         "mintPriceWei": "660000000000000",
@@ -2086,12 +2086,12 @@
       "beacon": "0xf70d1ed4f62CF3780157B0b421b7E2F45bD0991C",
       "implementation": "0x977f217887E085D298Cb3819cDAD5A0ee35F29B2",
       "codeBytes": 295,
-      "circuitsEtched": 8,
+      "circuitsEtched": 20,
       "transistors": {
         "contract": "0xBf0B72e195Ea4FC40E8d474dA1B579601100ae54",
         "mintPriceWei": "1000000000000",
         "mintPriceOKB": "0.000001",
-        "minted": 2530237,
+        "minted": 2530733,
         "supplyCap": 10000000,
         "soldOut": false
       }
@@ -3406,12 +3406,12 @@
       "beacon": "0xf70d1ed4f62CF3780157B0b421b7E2F45bD0991C",
       "implementation": "0x977f217887E085D298Cb3819cDAD5A0ee35F29B2",
       "codeBytes": 295,
-      "circuitsEtched": 49,
+      "circuitsEtched": 51,
       "transistors": {
         "contract": "0xadDA7D40d5c79022114d65a68140b450Fe3765b2",
         "mintPriceWei": "1000000000000000",
         "mintPriceOKB": "0.001",
-        "minted": 324404,
+        "minted": 324431,
         "supplyCap": 1000000,
         "soldOut": false
       }
@@ -3666,12 +3666,12 @@
       "beacon": "0xf70d1ed4f62CF3780157B0b421b7E2F45bD0991C",
       "implementation": "0x977f217887E085D298Cb3819cDAD5A0ee35F29B2",
       "codeBytes": 295,
-      "circuitsEtched": 6,
+      "circuitsEtched": 23,
       "transistors": {
         "contract": "0xe45D5a9B01582204f597eB0BE44d6e0a335CA6db",
         "mintPriceWei": "0",
         "mintPriceOKB": "0.0",
-        "minted": 9112020100010410,
+        "minted": 9112020100011952,
         "supplyCap": 1e+28,
         "soldOut": false
       }
@@ -4186,12 +4186,12 @@
       "beacon": "0xf70d1ed4f62CF3780157B0b421b7E2F45bD0991C",
       "implementation": "0x977f217887E085D298Cb3819cDAD5A0ee35F29B2",
       "codeBytes": 295,
-      "circuitsEtched": 6,
+      "circuitsEtched": 11,
       "transistors": {
         "contract": "0xb1bD14D8D364BA0672208FCa8AEf6aab5eF1b744",
         "mintPriceWei": "1000000000000",
         "mintPriceOKB": "0.000001",
-        "minted": 9781,
+        "minted": 11560,
         "supplyCap": 10000000000000,
         "soldOut": false
       }
@@ -4306,12 +4306,12 @@
       "beacon": "0xf70d1ed4f62CF3780157B0b421b7E2F45bD0991C",
       "implementation": "0x977f217887E085D298Cb3819cDAD5A0ee35F29B2",
       "codeBytes": 295,
-      "circuitsEtched": 5,
+      "circuitsEtched": 6,
       "transistors": {
         "contract": "0xBdfaCbDdD158EaC441a5C4F721D88C6B242CD39b",
         "mintPriceWei": "0",
         "mintPriceOKB": "0.0",
-        "minted": 2200330798,
+        "minted": 2200330800,
         "supplyCap": 1e+25,
         "soldOut": false
       }
@@ -4366,12 +4366,12 @@
       "beacon": "0xf70d1ed4f62CF3780157B0b421b7E2F45bD0991C",
       "implementation": "0x977f217887E085D298Cb3819cDAD5A0ee35F29B2",
       "codeBytes": 295,
-      "circuitsEtched": 0,
+      "circuitsEtched": 7,
       "transistors": {
         "contract": "0xaFB261D2b3b1E443A6EE127d9c31fBA6d15440C5",
         "mintPriceWei": "0",
         "mintPriceOKB": "0.0",
-        "minted": 0,
+        "minted": 1435,
         "supplyCap": 202699,
         "soldOut": false
       }
@@ -4506,12 +4506,12 @@
       "beacon": "0xf70d1ed4f62CF3780157B0b421b7E2F45bD0991C",
       "implementation": "0x977f217887E085D298Cb3819cDAD5A0ee35F29B2",
       "codeBytes": 295,
-      "circuitsEtched": 1022,
+      "circuitsEtched": 1023,
       "transistors": {
         "contract": "0x0F7E9ed401Fe35010eBC4d021a204bA031A23194",
         "mintPriceWei": "1000000000000",
         "mintPriceOKB": "0.000001",
-        "minted": 16511,
+        "minted": 16537,
         "supplyCap": 1000000000000,
         "soldOut": false
       }
@@ -4546,12 +4546,12 @@
       "beacon": "0xf70d1ed4f62CF3780157B0b421b7E2F45bD0991C",
       "implementation": "0x977f217887E085D298Cb3819cDAD5A0ee35F29B2",
       "codeBytes": 295,
-      "circuitsEtched": 4,
+      "circuitsEtched": 7,
       "transistors": {
         "contract": "0xF8192924a95754EfCA2Ba850DD79c2CF488A0D3c",
         "mintPriceWei": "66000000000",
         "mintPriceOKB": "0.000000066",
-        "minted": 481103,
+        "minted": 481160,
         "supplyCap": 1000000,
         "soldOut": false
       }
@@ -5366,7 +5366,7 @@
       "beacon": "0xf70d1ed4f62CF3780157B0b421b7E2F45bD0991C",
       "implementation": "0x977f217887E085D298Cb3819cDAD5A0ee35F29B2",
       "codeBytes": 295,
-      "circuitsEtched": 1405,
+      "circuitsEtched": 1422,
       "transistors": {
         "contract": "0x3FA393d3081AcCff9E7989619B688235F6d3EE3F",
         "mintPriceWei": "660000000000000",
@@ -5506,12 +5506,12 @@
       "beacon": "0xf70d1ed4f62CF3780157B0b421b7E2F45bD0991C",
       "implementation": "0x977f217887E085D298Cb3819cDAD5A0ee35F29B2",
       "codeBytes": 295,
-      "circuitsEtched": 28,
+      "circuitsEtched": 44,
       "transistors": {
         "contract": "0x8e71FC45ff47E5a7bA1ad2960793ebAdD2739D9e",
         "mintPriceWei": "100000000000000",
         "mintPriceOKB": "0.0001",
-        "minted": 997,
+        "minted": 2659,
         "supplyCap": 10000,
         "soldOut": false
       }
@@ -6086,12 +6086,12 @@
       "beacon": "0xf70d1ed4f62CF3780157B0b421b7E2F45bD0991C",
       "implementation": "0x977f217887E085D298Cb3819cDAD5A0ee35F29B2",
       "codeBytes": 295,
-      "circuitsEtched": 1,
+      "circuitsEtched": 2,
       "transistors": {
         "contract": "0xA0f693b8a30d415091cCcAbD085D4bDE4A3F5966",
         "mintPriceWei": "100000000000000",
         "mintPriceOKB": "0.0001",
-        "minted": 40,
+        "minted": 70,
         "supplyCap": 10000000,
         "soldOut": false
       }
@@ -6526,7 +6526,7 @@
       "beacon": "0xf70d1ed4f62CF3780157B0b421b7E2F45bD0991C",
       "implementation": "0x977f217887E085D298Cb3819cDAD5A0ee35F29B2",
       "codeBytes": 295,
-      "circuitsEtched": 7160,
+      "circuitsEtched": 7212,
       "transistors": {
         "contract": "0xBe6f94115D32f3AC3252bc4626573e739bEeb714",
         "mintPriceWei": "500000000000000",
@@ -6946,12 +6946,12 @@
       "beacon": "0xf70d1ed4f62CF3780157B0b421b7E2F45bD0991C",
       "implementation": "0x977f217887E085D298Cb3819cDAD5A0ee35F29B2",
       "codeBytes": 295,
-      "circuitsEtched": 4,
+      "circuitsEtched": 5,
       "transistors": {
         "contract": "0x6782B231De1Add44c4216eba9084c59e62B21888",
         "mintPriceWei": "660000000000000",
         "mintPriceOKB": "0.00066",
-        "minted": 49,
+        "minted": 50,
         "supplyCap": 100000,
         "soldOut": false
       }
@@ -7706,12 +7706,12 @@
       "beacon": "0xf70d1ed4f62CF3780157B0b421b7E2F45bD0991C",
       "implementation": "0x977f217887E085D298Cb3819cDAD5A0ee35F29B2",
       "codeBytes": 295,
-      "circuitsEtched": 1,
+      "circuitsEtched": 2,
       "transistors": {
         "contract": "0x05264cF3862266165401d3961935D0D230bC8fd6",
         "mintPriceWei": "10000000000000",
         "mintPriceOKB": "0.00001",
-        "minted": 44,
+        "minted": 615,
         "supplyCap": 10000,
         "soldOut": false
       }
@@ -7986,12 +7986,12 @@
       "beacon": "0xf70d1ed4f62CF3780157B0b421b7E2F45bD0991C",
       "implementation": "0x977f217887E085D298Cb3819cDAD5A0ee35F29B2",
       "codeBytes": 295,
-      "circuitsEtched": 1,
+      "circuitsEtched": 3,
       "transistors": {
         "contract": "0xB49c1e6E859B9961c3c3Bcf7e4471CF0fEcaeddb",
         "mintPriceWei": "0",
         "mintPriceOKB": "0.0",
-        "minted": 1,
+        "minted": 719,
         "supplyCap": 1000,
         "soldOut": false
       }
@@ -8046,7 +8046,7 @@
       "beacon": "0xf70d1ed4f62CF3780157B0b421b7E2F45bD0991C",
       "implementation": "0x977f217887E085D298Cb3819cDAD5A0ee35F29B2",
       "codeBytes": 295,
-      "circuitsEtched": 1,
+      "circuitsEtched": 2,
       "transistors": {
         "contract": "0xF65672b9A2009C39063443C0220CC1C7Fa3B7e6a",
         "mintPriceWei": "0",
@@ -8246,12 +8246,12 @@
       "beacon": "0xf70d1ed4f62CF3780157B0b421b7E2F45bD0991C",
       "implementation": "0x977f217887E085D298Cb3819cDAD5A0ee35F29B2",
       "codeBytes": 295,
-      "circuitsEtched": 8,
+      "circuitsEtched": 12,
       "transistors": {
         "contract": "0x5d7E99C4d1b71f4D24c9D53F41AED8196064A61F",
         "mintPriceWei": "0",
         "mintPriceOKB": "0.0",
-        "minted": 370,
+        "minted": 721,
         "supplyCap": 100000,
         "soldOut": false
       }
@@ -8266,12 +8266,12 @@
       "beacon": "0xf70d1ed4f62CF3780157B0b421b7E2F45bD0991C",
       "implementation": "0x977f217887E085D298Cb3819cDAD5A0ee35F29B2",
       "codeBytes": 295,
-      "circuitsEtched": 1,
+      "circuitsEtched": 6,
       "transistors": {
         "contract": "0x3896076BE165d6a7eC2a70CCF6876673fE245007",
         "mintPriceWei": "0",
         "mintPriceOKB": "0.0",
-        "minted": 163,
+        "minted": 581,
         "supplyCap": 10000,
         "soldOut": false
       }
@@ -8406,12 +8406,12 @@
       "beacon": "0xf70d1ed4f62CF3780157B0b421b7E2F45bD0991C",
       "implementation": "0x977f217887E085D298Cb3819cDAD5A0ee35F29B2",
       "codeBytes": 295,
-      "circuitsEtched": 19,
+      "circuitsEtched": 20,
       "transistors": {
         "contract": "0x80a7EB72bC4E559c47304Efe6a0f6e73717df5Cb",
         "mintPriceWei": "1",
         "mintPriceOKB": "0.000000000000000001",
-        "minted": 281,
+        "minted": 282,
         "supplyCap": 1e+24,
         "soldOut": false
       }
@@ -8446,12 +8446,12 @@
       "beacon": "0xf70d1ed4f62CF3780157B0b421b7E2F45bD0991C",
       "implementation": "0x977f217887E085D298Cb3819cDAD5A0ee35F29B2",
       "codeBytes": 295,
-      "circuitsEtched": 23,
+      "circuitsEtched": 26,
       "transistors": {
         "contract": "0x92DFda52386386Be40EFd7becB545139372C7139",
         "mintPriceWei": "0",
         "mintPriceOKB": "0.0",
-        "minted": 66000,
+        "minted": 68741,
         "supplyCap": 100000000,
         "soldOut": false
       }
@@ -8526,12 +8526,12 @@
       "beacon": "0xf70d1ed4f62CF3780157B0b421b7E2F45bD0991C",
       "implementation": "0x977f217887E085D298Cb3819cDAD5A0ee35F29B2",
       "codeBytes": 295,
-      "circuitsEtched": 4,
+      "circuitsEtched": 8,
       "transistors": {
         "contract": "0xE3D05dea04d5058eac631bE7DEC59173D583D2b9",
         "mintPriceWei": "0",
         "mintPriceOKB": "0.0",
-        "minted": 815,
+        "minted": 17201,
         "supplyCap": 1000000,
         "soldOut": false
       }
@@ -8566,7 +8566,7 @@
       "beacon": "0xf70d1ed4f62CF3780157B0b421b7E2F45bD0991C",
       "implementation": "0x977f217887E085D298Cb3819cDAD5A0ee35F29B2",
       "codeBytes": 295,
-      "circuitsEtched": 16,
+      "circuitsEtched": 17,
       "transistors": {
         "contract": "0x523161955D1963891640A111688678Fe6a9523ea",
         "mintPriceWei": "0",
@@ -8586,12 +8586,12 @@
       "beacon": "0xf70d1ed4f62CF3780157B0b421b7E2F45bD0991C",
       "implementation": "0x977f217887E085D298Cb3819cDAD5A0ee35F29B2",
       "codeBytes": 295,
-      "circuitsEtched": 23,
+      "circuitsEtched": 44,
       "transistors": {
         "contract": "0x9C85969C44076e1B7932d3Bed2Af142FA2CCfC72",
         "mintPriceWei": "500000",
         "mintPriceOKB": "0.0000000000005",
-        "minted": 1522,
+        "minted": 3163,
         "supplyCap": 2000000,
         "soldOut": false
       }
@@ -8666,12 +8666,12 @@
       "beacon": "0xf70d1ed4f62CF3780157B0b421b7E2F45bD0991C",
       "implementation": "0x977f217887E085D298Cb3819cDAD5A0ee35F29B2",
       "codeBytes": 295,
-      "circuitsEtched": 16,
+      "circuitsEtched": 19,
       "transistors": {
         "contract": "0x23772dab67EE8293698E32AEeB685D49C9f1AE51",
         "mintPriceWei": "1000000",
         "mintPriceOKB": "0.000000000001",
-        "minted": 488,
+        "minted": 904,
         "supplyCap": 1000000,
         "soldOut": false
       }
@@ -8706,12 +8706,12 @@
       "beacon": "0xf70d1ed4f62CF3780157B0b421b7E2F45bD0991C",
       "implementation": "0x977f217887E085D298Cb3819cDAD5A0ee35F29B2",
       "codeBytes": 295,
-      "circuitsEtched": 1,
+      "circuitsEtched": 67,
       "transistors": {
         "contract": "0x2Fed9577e9dE74dDE8268fb6f7936a63A56844e7",
         "mintPriceWei": "33330000",
         "mintPriceOKB": "0.00000000003333",
-        "minted": 53,
+        "minted": 212,
         "supplyCap": 9999,
         "soldOut": false
       }
@@ -8786,12 +8786,12 @@
       "beacon": "0xf70d1ed4f62CF3780157B0b421b7E2F45bD0991C",
       "implementation": "0x977f217887E085D298Cb3819cDAD5A0ee35F29B2",
       "codeBytes": 295,
-      "circuitsEtched": 6,
+      "circuitsEtched": 10,
       "transistors": {
         "contract": "0x168B2f9Bd80444b85783202455EFb54C7D80feD6",
         "mintPriceWei": "0",
         "mintPriceOKB": "0.0",
-        "minted": 721,
+        "minted": 859,
         "supplyCap": 1000000,
         "soldOut": false
       }
@@ -8806,12 +8806,12 @@
       "beacon": "0xf70d1ed4f62CF3780157B0b421b7E2F45bD0991C",
       "implementation": "0x977f217887E085D298Cb3819cDAD5A0ee35F29B2",
       "codeBytes": 295,
-      "circuitsEtched": 1,
+      "circuitsEtched": 2,
       "transistors": {
         "contract": "0x96bCbd899f9D422b7051C492213DBEC68699B798",
         "mintPriceWei": "0",
         "mintPriceOKB": "0.0",
-        "minted": 104,
+        "minted": 120,
         "supplyCap": 100000,
         "soldOut": false
       }
@@ -8846,12 +8846,12 @@
       "beacon": "0xf70d1ed4f62CF3780157B0b421b7E2F45bD0991C",
       "implementation": "0x977f217887E085D298Cb3819cDAD5A0ee35F29B2",
       "codeBytes": 295,
-      "circuitsEtched": 8,
+      "circuitsEtched": 10,
       "transistors": {
         "contract": "0x6B48c68457976550560590B5a0417694913B080a",
         "mintPriceWei": "0",
         "mintPriceOKB": "0.0",
-        "minted": 1443,
+        "minted": 1473,
         "supplyCap": 1000000,
         "soldOut": false
       }
@@ -8866,12 +8866,12 @@
       "beacon": "0xf70d1ed4f62CF3780157B0b421b7E2F45bD0991C",
       "implementation": "0x977f217887E085D298Cb3819cDAD5A0ee35F29B2",
       "codeBytes": 295,
-      "circuitsEtched": 3,
+      "circuitsEtched": 4,
       "transistors": {
         "contract": "0x9d3Cf72bf9d080689bf97d54FF00758A7597caAc",
         "mintPriceWei": "0",
         "mintPriceOKB": "0.0",
-        "minted": 158,
+        "minted": 159,
         "supplyCap": 10000,
         "soldOut": false
       }
@@ -8966,7 +8966,7 @@
       "beacon": "0xf70d1ed4f62CF3780157B0b421b7E2F45bD0991C",
       "implementation": "0x977f217887E085D298Cb3819cDAD5A0ee35F29B2",
       "codeBytes": 295,
-      "circuitsEtched": 10,
+      "circuitsEtched": 12,
       "transistors": {
         "contract": "0xd1Aac2c96094fd9B9EE4C8e717620B132Fc2098c",
         "mintPriceWei": "1000",
@@ -9033,6 +9033,866 @@
         "mintPriceOKB": "0.0",
         "minted": 1479,
         "supplyCap": 10000,
+        "soldOut": false
+      }
+    },
+    {
+      "index": 449,
+      "address": "0x06Ba166258a89a26801C57193c4c3bb21bBeaCDb",
+      "name": "Gris",
+      "symbol": "GRIS",
+      "creator": "0x44B50416759638987f91aCC8269cbDe3aC579DB8",
+      "owner": "0x44B50416759638987f91aCC8269cbDe3aC579DB8",
+      "beacon": "0xf70d1ed4f62CF3780157B0b421b7E2F45bD0991C",
+      "implementation": "0x977f217887E085D298Cb3819cDAD5A0ee35F29B2",
+      "codeBytes": 295,
+      "circuitsEtched": 1,
+      "transistors": {
+        "contract": "0xcb18Ec3A37f9FCe5461457a09fbc537fB70c6776",
+        "mintPriceWei": "0",
+        "mintPriceOKB": "0.0",
+        "minted": 27,
+        "supplyCap": 10000,
+        "soldOut": false
+      }
+    },
+    {
+      "index": 450,
+      "address": "0x3219771F4934e4B93e06F971fB491B3b472Ef089",
+      "name": "FlapOut Brains",
+      "symbol": "FLAPB",
+      "creator": "0xa8152417b40728Be3762131144Fb228F30D801Ab",
+      "owner": "0xa8152417b40728Be3762131144Fb228F30D801Ab",
+      "beacon": "0xf70d1ed4f62CF3780157B0b421b7E2F45bD0991C",
+      "implementation": "0x977f217887E085D298Cb3819cDAD5A0ee35F29B2",
+      "codeBytes": 295,
+      "circuitsEtched": 12,
+      "transistors": {
+        "contract": "0xE3fe5A02531553E1Cf0aa9Bd56820dFc5715d252",
+        "mintPriceWei": "0",
+        "mintPriceOKB": "0.0",
+        "minted": 1000000000000,
+        "supplyCap": 1000000000000,
+        "soldOut": true
+      }
+    },
+    {
+      "index": 451,
+      "address": "0x5A0E4F5936C6E4d9ce617C81e7e53F5a2d2104Fd",
+      "name": "Certified by Circuit",
+      "symbol": "CERT",
+      "creator": "0x4F4469B144808c3c47d95e6656674aF57f445926",
+      "owner": "0x4F4469B144808c3c47d95e6656674aF57f445926",
+      "beacon": "0xf70d1ed4f62CF3780157B0b421b7E2F45bD0991C",
+      "implementation": "0x977f217887E085D298Cb3819cDAD5A0ee35F29B2",
+      "codeBytes": 295,
+      "circuitsEtched": 0,
+      "transistors": {
+        "contract": "0x272a5606617BFe74Ab0a6E2607cA22D9397461F2",
+        "mintPriceWei": "10000000000",
+        "mintPriceOKB": "0.00000001",
+        "minted": 0,
+        "supplyCap": 1000000,
+        "soldOut": false
+      }
+    },
+    {
+      "index": 452,
+      "address": "0x9022b84BAaD1e227433Cb0Df32Bc70D2d9c8873b",
+      "name": "Certified by Circuit",
+      "symbol": "CERT",
+      "creator": "0x4F4469B144808c3c47d95e6656674aF57f445926",
+      "owner": "0x4F4469B144808c3c47d95e6656674aF57f445926",
+      "beacon": "0xf70d1ed4f62CF3780157B0b421b7E2F45bD0991C",
+      "implementation": "0x977f217887E085D298Cb3819cDAD5A0ee35F29B2",
+      "codeBytes": 295,
+      "circuitsEtched": 1,
+      "transistors": {
+        "contract": "0xdC51e66DF5E3ab29bbd22839584a2Ed35821ce47",
+        "mintPriceWei": "1",
+        "mintPriceOKB": "0.000000000000000001",
+        "minted": 224,
+        "supplyCap": 1000000,
+        "soldOut": false
+      }
+    },
+    {
+      "index": 453,
+      "address": "0x215a67c3495BdAAaA9D7294399c9635582d6FfcB",
+      "name": "ExitProof Guard",
+      "symbol": "EXITP",
+      "creator": "0x2Ef673B3E40acFc1E378C2E15b9a03756b2CC92C",
+      "owner": "0x2Ef673B3E40acFc1E378C2E15b9a03756b2CC92C",
+      "beacon": "0xf70d1ed4f62CF3780157B0b421b7E2F45bD0991C",
+      "implementation": "0x977f217887E085D298Cb3819cDAD5A0ee35F29B2",
+      "codeBytes": 295,
+      "circuitsEtched": 1,
+      "transistors": {
+        "contract": "0x9927D1BDE878121C0ADF3F673c9451ffB50b1875",
+        "mintPriceWei": "0",
+        "mintPriceOKB": "0.0",
+        "minted": 54,
+        "supplyCap": 10000,
+        "soldOut": false
+      }
+    },
+    {
+      "index": 454,
+      "address": "0x3A49E01c0080FF9F99B5Df164e7ac27941836603",
+      "name": "DeSpell Pool Judgment",
+      "symbol": "DSPJ",
+      "creator": "0xAA1Ad3E8D3529356aC58E28feD9080Ff530f07ee",
+      "owner": "0xAA1Ad3E8D3529356aC58E28feD9080Ff530f07ee",
+      "beacon": "0xf70d1ed4f62CF3780157B0b421b7E2F45bD0991C",
+      "implementation": "0x977f217887E085D298Cb3819cDAD5A0ee35F29B2",
+      "codeBytes": 295,
+      "circuitsEtched": 1,
+      "transistors": {
+        "contract": "0x174D6c9fB60ED837Ff0666582f9036F6a1Af17eD",
+        "mintPriceWei": "1",
+        "mintPriceOKB": "0.000000000000000001",
+        "minted": 157,
+        "supplyCap": 10000,
+        "soldOut": false
+      }
+    },
+    {
+      "index": 455,
+      "address": "0xDFd3A2BB3a0B8bCDEBCD2230671c0af335b6A322",
+      "name": "TapeFly Research",
+      "symbol": "TFR",
+      "creator": "0x3f665386b41Fa15c5ccCeE983050a236E6a10108",
+      "owner": "0x3f665386b41Fa15c5ccCeE983050a236E6a10108",
+      "beacon": "0xf70d1ed4f62CF3780157B0b421b7E2F45bD0991C",
+      "implementation": "0x977f217887E085D298Cb3819cDAD5A0ee35F29B2",
+      "codeBytes": 295,
+      "circuitsEtched": 1,
+      "transistors": {
+        "contract": "0x797c9Fa39723b0Aa7eD95C82163c258547D68E50",
+        "mintPriceWei": "100",
+        "mintPriceOKB": "0.0000000000000001",
+        "minted": 337,
+        "supplyCap": 1000000,
+        "soldOut": false
+      }
+    },
+    {
+      "index": 456,
+      "address": "0x6Eac4d5CA7fC219bFeaa3770B8A1df640130bDD3",
+      "name": "Lucky",
+      "symbol": "TT",
+      "creator": "0x82B104C57666e7Aa22a37B7EA49d89f8B80Cd90E",
+      "owner": "0x82B104C57666e7Aa22a37B7EA49d89f8B80Cd90E",
+      "beacon": "0xf70d1ed4f62CF3780157B0b421b7E2F45bD0991C",
+      "implementation": "0x977f217887E085D298Cb3819cDAD5A0ee35F29B2",
+      "codeBytes": 295,
+      "circuitsEtched": 0,
+      "transistors": {
+        "contract": "0xc34A2A2Eeb141Bf6B0C606b304AF0Da895240F33",
+        "mintPriceWei": "100000",
+        "mintPriceOKB": "0.0000000000001",
+        "minted": 100,
+        "supplyCap": 100000,
+        "soldOut": false
+      }
+    },
+    {
+      "index": 457,
+      "address": "0xdf516349D0bE42A49De66F7B343867b2808585F9",
+      "name": "testd90E",
+      "symbol": "CPU",
+      "creator": "0x82B104C57666e7Aa22a37B7EA49d89f8B80Cd90E",
+      "owner": "0x82B104C57666e7Aa22a37B7EA49d89f8B80Cd90E",
+      "beacon": "0xf70d1ed4f62CF3780157B0b421b7E2F45bD0991C",
+      "implementation": "0x977f217887E085D298Cb3819cDAD5A0ee35F29B2",
+      "codeBytes": 295,
+      "circuitsEtched": 1,
+      "transistors": {
+        "contract": "0x71912493bA472F399c0D888C5E90dFeC699D92FE",
+        "mintPriceWei": "1000000",
+        "mintPriceOKB": "0.000000000001",
+        "minted": 1,
+        "supplyCap": 100000,
+        "soldOut": false
+      }
+    },
+    {
+      "index": 458,
+      "address": "0xC918A6B688494CaAE83DAeDE5EA0B643EfABF1fd",
+      "name": "TapeVeil",
+      "symbol": "CPU",
+      "creator": "0x22080Cab382634EB9a162D1926899b41BE7586E0",
+      "owner": "0x22080Cab382634EB9a162D1926899b41BE7586E0",
+      "beacon": "0xf70d1ed4f62CF3780157B0b421b7E2F45bD0991C",
+      "implementation": "0x977f217887E085D298Cb3819cDAD5A0ee35F29B2",
+      "codeBytes": 295,
+      "circuitsEtched": 3,
+      "transistors": {
+        "contract": "0xbbf3a5C603d9c5a6AA4F3dc87c27dFd22D1E367d",
+        "mintPriceWei": "100000",
+        "mintPriceOKB": "0.0000000000001",
+        "minted": 122,
+        "supplyCap": 100000,
+        "soldOut": false
+      }
+    },
+    {
+      "index": 459,
+      "address": "0x9BD1D2F2e43509B4CfB054dF5456792291BD98a4",
+      "name": "Tape3in1",
+      "symbol": "CPU",
+      "creator": "0x22080Cab382634EB9a162D1926899b41BE7586E0",
+      "owner": "0x22080Cab382634EB9a162D1926899b41BE7586E0",
+      "beacon": "0xf70d1ed4f62CF3780157B0b421b7E2F45bD0991C",
+      "implementation": "0x977f217887E085D298Cb3819cDAD5A0ee35F29B2",
+      "codeBytes": 295,
+      "circuitsEtched": 2,
+      "transistors": {
+        "contract": "0x8fBEfD6082a6bB39CB76621fA48fB51d9fa56CFB",
+        "mintPriceWei": "100000",
+        "mintPriceOKB": "0.0000000000001",
+        "minted": 200,
+        "supplyCap": 100000,
+        "soldOut": false
+      }
+    },
+    {
+      "index": 460,
+      "address": "0xc97aC85B6364B3b20101E4dF198FEEDf648183fC",
+      "name": "youtape",
+      "symbol": "youtape",
+      "creator": "0x111f521A7d19aEf1dFBc3A7dbe50d46629C7A2D1",
+      "owner": "0x111f521A7d19aEf1dFBc3A7dbe50d46629C7A2D1",
+      "beacon": "0xf70d1ed4f62CF3780157B0b421b7E2F45bD0991C",
+      "implementation": "0x977f217887E085D298Cb3819cDAD5A0ee35F29B2",
+      "codeBytes": 295,
+      "circuitsEtched": 1,
+      "transistors": {
+        "contract": "0x7Ef2B0AbD52e2F2BE3f36203fcb3A5138ee593C8",
+        "mintPriceWei": "10000",
+        "mintPriceOKB": "0.00000000000001",
+        "minted": 200,
+        "supplyCap": 10000000,
+        "soldOut": false
+      }
+    },
+    {
+      "index": 461,
+      "address": "0x099004AAf7142FB7AD849C4714Cf943583Bca773",
+      "name": "CircuitWill",
+      "symbol": "CWILL",
+      "creator": "0x57D1d4DC4e3F05f68ffe78D61193558e0EC71961",
+      "owner": "0x57D1d4DC4e3F05f68ffe78D61193558e0EC71961",
+      "beacon": "0xf70d1ed4f62CF3780157B0b421b7E2F45bD0991C",
+      "implementation": "0x977f217887E085D298Cb3819cDAD5A0ee35F29B2",
+      "codeBytes": 295,
+      "circuitsEtched": 6,
+      "transistors": {
+        "contract": "0x50d561bF40a06332b6A65d3F9A3e7E826ecacCee",
+        "mintPriceWei": "0",
+        "mintPriceOKB": "0.0",
+        "minted": 1378,
+        "supplyCap": 1000000,
+        "soldOut": false
+      }
+    },
+    {
+      "index": 462,
+      "address": "0xC82703588168CbBFBAdf53044FA74284a071919e",
+      "name": "TapeBounty CPU",
+      "symbol": "TBNTY",
+      "creator": "0x5556A851e8fB24B22a63b81939c9eaF33C2FB1EA",
+      "owner": "0x5556A851e8fB24B22a63b81939c9eaF33C2FB1EA",
+      "beacon": "0xf70d1ed4f62CF3780157B0b421b7E2F45bD0991C",
+      "implementation": "0x977f217887E085D298Cb3819cDAD5A0ee35F29B2",
+      "codeBytes": 295,
+      "circuitsEtched": 0,
+      "transistors": {
+        "contract": "0x874DE50d5810C084eaB933A201bb09f5376F3cF6",
+        "mintPriceWei": "10000",
+        "mintPriceOKB": "0.00000000000001",
+        "minted": 0,
+        "supplyCap": 21000000,
+        "soldOut": false
+      }
+    },
+    {
+      "index": 463,
+      "address": "0x2e9Cf41782e094Eb954f59cB0F3713C5f5fDF611",
+      "name": "testa39a",
+      "symbol": "CPU",
+      "creator": "0xCbEcf4E951b3b5960987B897D7A7B328f5c0a39a",
+      "owner": "0xCbEcf4E951b3b5960987B897D7A7B328f5c0a39a",
+      "beacon": "0xf70d1ed4f62CF3780157B0b421b7E2F45bD0991C",
+      "implementation": "0x977f217887E085D298Cb3819cDAD5A0ee35F29B2",
+      "codeBytes": 295,
+      "circuitsEtched": 1,
+      "transistors": {
+        "contract": "0xE43A1bfC8fF8fb3BFE2E11cae5036C38aef2e4bf",
+        "mintPriceWei": "1000000",
+        "mintPriceOKB": "0.000000000001",
+        "minted": 1,
+        "supplyCap": 100000,
+        "soldOut": false
+      }
+    },
+    {
+      "index": 464,
+      "address": "0xC24719a7F476898a72080B03aB77FF609114f8b5",
+      "name": "HATCHIP Chips",
+      "symbol": "HTCHIP",
+      "creator": "0x3707945131b67ce4A8258526c6a550D2A57a0f6b",
+      "owner": "0x3707945131b67ce4A8258526c6a550D2A57a0f6b",
+      "beacon": "0xf70d1ed4f62CF3780157B0b421b7E2F45bD0991C",
+      "implementation": "0x977f217887E085D298Cb3819cDAD5A0ee35F29B2",
+      "codeBytes": 295,
+      "circuitsEtched": 3,
+      "transistors": {
+        "contract": "0x1920CE660Ffb9C6c75dE3cd09A2745422693435E",
+        "mintPriceWei": "0",
+        "mintPriceOKB": "0.0",
+        "minted": 1864,
+        "supplyCap": 10000,
+        "soldOut": false
+      }
+    },
+    {
+      "index": 465,
+      "address": "0x35C6EcB626f32663Ad3B11d4312cec17e6b854A6",
+      "name": "Chess Arena",
+      "symbol": "CHESS",
+      "creator": "0x50791b72B45A858D78f5155B934985D37394A113",
+      "owner": "0x50791b72B45A858D78f5155B934985D37394A113",
+      "beacon": "0xf70d1ed4f62CF3780157B0b421b7E2F45bD0991C",
+      "implementation": "0x977f217887E085D298Cb3819cDAD5A0ee35F29B2",
+      "codeBytes": 295,
+      "circuitsEtched": 1,
+      "transistors": {
+        "contract": "0x210b076ed1e6C26BB685676198Deff99B3A0E0a9",
+        "mintPriceWei": "0",
+        "mintPriceOKB": "0.0",
+        "minted": 4130,
+        "supplyCap": 100000,
+        "soldOut": false
+      }
+    },
+    {
+      "index": 466,
+      "address": "0xe438C515597A446F305Ce52D5AA240CA00db2143",
+      "name": "Darwin",
+      "symbol": "DRWN",
+      "creator": "0x0B1867F2F78AdBC77d6efeDb58D7A46533d5484c",
+      "owner": "0x0B1867F2F78AdBC77d6efeDb58D7A46533d5484c",
+      "beacon": "0xf70d1ed4f62CF3780157B0b421b7E2F45bD0991C",
+      "implementation": "0x977f217887E085D298Cb3819cDAD5A0ee35F29B2",
+      "codeBytes": 295,
+      "circuitsEtched": 13,
+      "transistors": {
+        "contract": "0x70154796718422206e153DDc1913a2e597384b59",
+        "mintPriceWei": "0",
+        "mintPriceOKB": "0.0",
+        "minted": 20350,
+        "supplyCap": 1000000,
+        "soldOut": false
+      }
+    },
+    {
+      "index": 467,
+      "address": "0xF85aC9B76E5053Ec092935FA3EADA6eB09b46578",
+      "name": "Sirocco",
+      "symbol": "SRCO",
+      "creator": "0x1fd6a4cB36f17d70D074d49834770ff1cc683150",
+      "owner": "0x1fd6a4cB36f17d70D074d49834770ff1cc683150",
+      "beacon": "0xf70d1ed4f62CF3780157B0b421b7E2F45bD0991C",
+      "implementation": "0x977f217887E085D298Cb3819cDAD5A0ee35F29B2",
+      "codeBytes": 295,
+      "circuitsEtched": 3,
+      "transistors": {
+        "contract": "0x41390Aa9dFf721a668F32F45Af7e3dB94427c60F",
+        "mintPriceWei": "0",
+        "mintPriceOKB": "0.0",
+        "minted": 5100,
+        "supplyCap": 1000000,
+        "soldOut": false
+      }
+    },
+    {
+      "index": 468,
+      "address": "0x7063174C5e69badD8B98B9dEc2a538cfFbaC4C7a",
+      "name": "Latchkey Policy",
+      "symbol": "LATCH",
+      "creator": "0xf56Efe898915dE4C6c3d10E8607D5aE084F23E10",
+      "owner": "0xf56Efe898915dE4C6c3d10E8607D5aE084F23E10",
+      "beacon": "0xf70d1ed4f62CF3780157B0b421b7E2F45bD0991C",
+      "implementation": "0x977f217887E085D298Cb3819cDAD5A0ee35F29B2",
+      "codeBytes": 295,
+      "circuitsEtched": 2,
+      "transistors": {
+        "contract": "0xDd8D0775a5F740344C6375351A8FB446f6aFAA03",
+        "mintPriceWei": "0",
+        "mintPriceOKB": "0.0",
+        "minted": 2000,
+        "supplyCap": 1000000,
+        "soldOut": false
+      }
+    },
+    {
+      "index": 469,
+      "address": "0xbA2Bdac7D42d1B141Cf43e8b5D0A9ffB19fc91C0",
+      "name": "TapeID",
+      "symbol": "TAPEID",
+      "creator": "0x3f665386b41Fa15c5ccCeE983050a236E6a10108",
+      "owner": "0x3f665386b41Fa15c5ccCeE983050a236E6a10108",
+      "beacon": "0xf70d1ed4f62CF3780157B0b421b7E2F45bD0991C",
+      "implementation": "0x977f217887E085D298Cb3819cDAD5A0ee35F29B2",
+      "codeBytes": 295,
+      "circuitsEtched": 1,
+      "transistors": {
+        "contract": "0x165320D844B38F3b8408576D7ad7Ea87206aAb9d",
+        "mintPriceWei": "10000",
+        "mintPriceOKB": "0.00000000000001",
+        "minted": 45,
+        "supplyCap": 1000000,
+        "soldOut": false
+      }
+    },
+    {
+      "index": 470,
+      "address": "0x9515C120004Bd435361F9e179247656EF3c19f8E",
+      "name": "Two-Factor Gate",
+      "symbol": "TFG",
+      "creator": "0x309d107E9117059a58fc6d597968f6C64bb656f4",
+      "owner": "0x309d107E9117059a58fc6d597968f6C64bb656f4",
+      "beacon": "0xf70d1ed4f62CF3780157B0b421b7E2F45bD0991C",
+      "implementation": "0x977f217887E085D298Cb3819cDAD5A0ee35F29B2",
+      "codeBytes": 295,
+      "circuitsEtched": 4,
+      "transistors": {
+        "contract": "0xc0b51AA3E808692173524854f014b6Ad33A45744",
+        "mintPriceWei": "0",
+        "mintPriceOKB": "0.0",
+        "minted": 340,
+        "supplyCap": 10000,
+        "soldOut": false
+      }
+    },
+    {
+      "index": 471,
+      "address": "0x9B16D890Db307403a432cB5357C57B70A886a6c5",
+      "name": "TapeVeil",
+      "symbol": "TVGATE",
+      "creator": "0x22080Cab382634EB9a162D1926899b41BE7586E0",
+      "owner": "0x22080Cab382634EB9a162D1926899b41BE7586E0",
+      "beacon": "0xf70d1ed4f62CF3780157B0b421b7E2F45bD0991C",
+      "implementation": "0x977f217887E085D298Cb3819cDAD5A0ee35F29B2",
+      "codeBytes": 295,
+      "circuitsEtched": 0,
+      "transistors": {
+        "contract": "0xDDa29d321B930cc8Cf278A800E52a862fD496e90",
+        "mintPriceWei": "100000",
+        "mintPriceOKB": "0.0000000000001",
+        "minted": 1000,
+        "supplyCap": 1000000,
+        "soldOut": false
+      }
+    },
+    {
+      "index": 472,
+      "address": "0x8F263D4f4Dd95432132b6062fbEa89a01464425e",
+      "name": "Delve Foundry",
+      "symbol": "DLV",
+      "creator": "0xcb7d4929F0f38eb81f7C43b1b35e6a875B6d4233",
+      "owner": "0xcb7d4929F0f38eb81f7C43b1b35e6a875B6d4233",
+      "beacon": "0xf70d1ed4f62CF3780157B0b421b7E2F45bD0991C",
+      "implementation": "0x977f217887E085D298Cb3819cDAD5A0ee35F29B2",
+      "codeBytes": 295,
+      "circuitsEtched": 8,
+      "transistors": {
+        "contract": "0xB068b12d329ecea45D6235e7Bf1c3d054e35A8Af",
+        "mintPriceWei": "0",
+        "mintPriceOKB": "0.0",
+        "minted": 11000,
+        "supplyCap": 1000000,
+        "soldOut": false
+      }
+    },
+    {
+      "index": 473,
+      "address": "0x82a4E3c07FA0a95AACA99C2296986416dbE08f17",
+      "name": "AdPact",
+      "symbol": "ADPT",
+      "creator": "0x08e6e275803793ddF64e47206e1BcBF4a3995773",
+      "owner": "0x08e6e275803793ddF64e47206e1BcBF4a3995773",
+      "beacon": "0xf70d1ed4f62CF3780157B0b421b7E2F45bD0991C",
+      "implementation": "0x977f217887E085D298Cb3819cDAD5A0ee35F29B2",
+      "codeBytes": 295,
+      "circuitsEtched": 1,
+      "transistors": {
+        "contract": "0xba69378C6fB94B95404D1b37f8c064a23c073dC2",
+        "mintPriceWei": "0",
+        "mintPriceOKB": "0.0",
+        "minted": 1,
+        "supplyCap": 210000,
+        "soldOut": false
+      }
+    },
+    {
+      "index": 474,
+      "address": "0xDd3F87Ef37e0CA4f04431eB70D8Ecb9227f4e82f",
+      "name": "TapeEarn",
+      "symbol": "TEARN",
+      "creator": "0xCC1668E740950Ed8820f7A45BDc8F6Fa8d784144",
+      "owner": "0xCC1668E740950Ed8820f7A45BDc8F6Fa8d784144",
+      "beacon": "0xf70d1ed4f62CF3780157B0b421b7E2F45bD0991C",
+      "implementation": "0x977f217887E085D298Cb3819cDAD5A0ee35F29B2",
+      "codeBytes": 295,
+      "circuitsEtched": 1,
+      "transistors": {
+        "contract": "0xAA17b4aDaFD48aE50107853ff3f17805DFD2B83F",
+        "mintPriceWei": "100000",
+        "mintPriceOKB": "0.0000000000001",
+        "minted": 19,
+        "supplyCap": 100000,
+        "soldOut": false
+      }
+    },
+    {
+      "index": 475,
+      "address": "0x4Cf4eDeA8d17635dE3289AfE6D32E884Cea93937",
+      "name": "Luckwire",
+      "symbol": "LUCK",
+      "creator": "0x77a3574d8A21201f1E4fE3C6318c8E3AAA185Bf0",
+      "owner": "0x77a3574d8A21201f1E4fE3C6318c8E3AAA185Bf0",
+      "beacon": "0xf70d1ed4f62CF3780157B0b421b7E2F45bD0991C",
+      "implementation": "0x977f217887E085D298Cb3819cDAD5A0ee35F29B2",
+      "codeBytes": 295,
+      "circuitsEtched": 2,
+      "transistors": {
+        "contract": "0x9a3616b5371f661B9858128A2874d6A203293C24",
+        "mintPriceWei": "1",
+        "mintPriceOKB": "0.000000000000000001",
+        "minted": 215,
+        "supplyCap": 100000,
+        "soldOut": false
+      }
+    },
+    {
+      "index": 476,
+      "address": "0xB57A16b229594393D6aed95FD3279442c470De8d",
+      "name": "TapeGate",
+      "symbol": "TGATE",
+      "creator": "0x2e69A524fdA9fa745AB7Db34b793a5d231390385",
+      "owner": "0x2e69A524fdA9fa745AB7Db34b793a5d231390385",
+      "beacon": "0xf70d1ed4f62CF3780157B0b421b7E2F45bD0991C",
+      "implementation": "0x977f217887E085D298Cb3819cDAD5A0ee35F29B2",
+      "codeBytes": 295,
+      "circuitsEtched": 4,
+      "transistors": {
+        "contract": "0x169F50e4aC4cDD78d3C0D14B074cfBeF029Bf1A3",
+        "mintPriceWei": "0",
+        "mintPriceOKB": "0.0",
+        "minted": 700,
+        "supplyCap": 100000,
+        "soldOut": false
+      }
+    },
+    {
+      "index": 477,
+      "address": "0x9895e95819aC9f2F17cE8c646BA0E1081E4E677A",
+      "name": "testd331",
+      "symbol": "CPU",
+      "creator": "0x5166D829e38E78F402c2B0be289ADb086CB5d331",
+      "owner": "0x5166D829e38E78F402c2B0be289ADb086CB5d331",
+      "beacon": "0xf70d1ed4f62CF3780157B0b421b7E2F45bD0991C",
+      "implementation": "0x977f217887E085D298Cb3819cDAD5A0ee35F29B2",
+      "codeBytes": 295,
+      "circuitsEtched": 2,
+      "transistors": {
+        "contract": "0x5bd464ecD68fb11Db3a80C2076DEc6d200fEa446",
+        "mintPriceWei": "1000000",
+        "mintPriceOKB": "0.000000000001",
+        "minted": 4,
+        "supplyCap": 100000,
+        "soldOut": false
+      }
+    },
+    {
+      "index": 478,
+      "address": "0x5817B9CD1c6Bff45934f4C184734be5d95e20E5A",
+      "name": "Xing",
+      "symbol": "XING",
+      "creator": "0x2D8035480831Ae699D1Bf678d6FcB006B9c6448a",
+      "owner": "0x2D8035480831Ae699D1Bf678d6FcB006B9c6448a",
+      "beacon": "0xf70d1ed4f62CF3780157B0b421b7E2F45bD0991C",
+      "implementation": "0x977f217887E085D298Cb3819cDAD5A0ee35F29B2",
+      "codeBytes": 295,
+      "circuitsEtched": 9,
+      "transistors": {
+        "contract": "0x7E96DB190DC301CaaB73999B5c27f2b2419D53c0",
+        "mintPriceWei": "0",
+        "mintPriceOKB": "0.0",
+        "minted": 172,
+        "supplyCap": 10000,
+        "soldOut": false
+      }
+    },
+    {
+      "index": 479,
+      "address": "0x8d574785BF20248F6343ADa7E651f798Cd7d98a1",
+      "name": "AgentLock",
+      "symbol": "ALOCK",
+      "creator": "0x1C78d228F991310939E8a6D7Bb1f3d608A2C31Ca",
+      "owner": "0x1C78d228F991310939E8a6D7Bb1f3d608A2C31Ca",
+      "beacon": "0xf70d1ed4f62CF3780157B0b421b7E2F45bD0991C",
+      "implementation": "0x977f217887E085D298Cb3819cDAD5A0ee35F29B2",
+      "codeBytes": 295,
+      "circuitsEtched": 1,
+      "transistors": {
+        "contract": "0x6f1c85276258ac5A778778f73839C4cCF2b8b7fC",
+        "mintPriceWei": "0",
+        "mintPriceOKB": "0.0",
+        "minted": 213,
+        "supplyCap": 10000,
+        "soldOut": false
+      }
+    },
+    {
+      "index": 480,
+      "address": "0x751De312a6B3731e4FAECDa8a2d631c91a6673FD",
+      "name": "Leash Policy",
+      "symbol": "LSHP",
+      "creator": "0x2f826606569e1AAd7C80Cc844526e089F7313E8F",
+      "owner": "0x2f826606569e1AAd7C80Cc844526e089F7313E8F",
+      "beacon": "0xf70d1ed4f62CF3780157B0b421b7E2F45bD0991C",
+      "implementation": "0x977f217887E085D298Cb3819cDAD5A0ee35F29B2",
+      "codeBytes": 295,
+      "circuitsEtched": 1,
+      "transistors": {
+        "contract": "0xa9bb3d889F03f11eDBA5A0bF26b91E9660032aE1",
+        "mintPriceWei": "0",
+        "mintPriceOKB": "0.0",
+        "minted": 15,
+        "supplyCap": 10000,
+        "soldOut": false
+      }
+    },
+    {
+      "index": 481,
+      "address": "0x40Da653a117849622de158a74a3D9DFD27C66E4a",
+      "name": "ANNEAL",
+      "symbol": "ANL",
+      "creator": "0x7898596d10d14A85F4915F04850c869165d3a288",
+      "owner": "0x7898596d10d14A85F4915F04850c869165d3a288",
+      "beacon": "0xf70d1ed4f62CF3780157B0b421b7E2F45bD0991C",
+      "implementation": "0x977f217887E085D298Cb3819cDAD5A0ee35F29B2",
+      "codeBytes": 295,
+      "circuitsEtched": 8,
+      "transistors": {
+        "contract": "0x57796d561f8dC54c29e8B4c35389E397FeaD05E9",
+        "mintPriceWei": "0",
+        "mintPriceOKB": "0.0",
+        "minted": 100000,
+        "supplyCap": 100000,
+        "soldOut": true
+      }
+    },
+    {
+      "index": 482,
+      "address": "0x7fB561c16E62D0135E366E2A0e38351979AF1b0d",
+      "name": "Tape6502",
+      "symbol": "T6502",
+      "creator": "0xB1ebB1573434B2A247f7177220ec547E42E816B7",
+      "owner": "0xB1ebB1573434B2A247f7177220ec547E42E816B7",
+      "beacon": "0xf70d1ed4f62CF3780157B0b421b7E2F45bD0991C",
+      "implementation": "0x977f217887E085D298Cb3819cDAD5A0ee35F29B2",
+      "codeBytes": 295,
+      "circuitsEtched": 1,
+      "transistors": {
+        "contract": "0xC828632530BD8dc20E4159FF79A13F2b418F7b9D",
+        "mintPriceWei": "1000",
+        "mintPriceOKB": "0.000000000000001",
+        "minted": 3121,
+        "supplyCap": 10000,
+        "soldOut": false
+      }
+    },
+    {
+      "index": 483,
+      "address": "0x6abE25E14FF2065aca6De6B6Cb8c6b3FA877B3DA",
+      "name": "TapeLaunch Container",
+      "symbol": "TLC",
+      "creator": "0xEDbA353879cA3d98a4F1d434368784bAE4886a2f",
+      "owner": "0xEDbA353879cA3d98a4F1d434368784bAE4886a2f",
+      "beacon": "0xf70d1ed4f62CF3780157B0b421b7E2F45bD0991C",
+      "implementation": "0x977f217887E085D298Cb3819cDAD5A0ee35F29B2",
+      "codeBytes": 295,
+      "circuitsEtched": 1,
+      "transistors": {
+        "contract": "0xabA6261aBB2A28ce32bA6611Ca105F218675707B",
+        "mintPriceWei": "1000000",
+        "mintPriceOKB": "0.000000000001",
+        "minted": 1,
+        "supplyCap": 100000,
+        "soldOut": false
+      }
+    },
+    {
+      "index": 484,
+      "address": "0xbDc0449eeEc58b4B3eA4Cc29BF1D2e232187Fbef",
+      "name": "CircuitPolicy Gates",
+      "symbol": "CPGATE",
+      "creator": "0xD5CBc45B23C01B89664f5CfbbAe8D4D60d842771",
+      "owner": "0xD5CBc45B23C01B89664f5CfbbAe8D4D60d842771",
+      "beacon": "0xf70d1ed4f62CF3780157B0b421b7E2F45bD0991C",
+      "implementation": "0x977f217887E085D298Cb3819cDAD5A0ee35F29B2",
+      "codeBytes": 295,
+      "circuitsEtched": 1,
+      "transistors": {
+        "contract": "0x20EB13C8b176254A76576bD0280c4221c7864Ee6",
+        "mintPriceWei": "10000",
+        "mintPriceOKB": "0.00000000000001",
+        "minted": 141,
+        "supplyCap": 1000000,
+        "soldOut": false
+      }
+    },
+    {
+      "index": 485,
+      "address": "0x1a8E0b1faB1C26a858566b16547360d3D7852263",
+      "name": "TapeLock Guardian",
+      "symbol": "TLG",
+      "creator": "0x5584913423C4C1a3440D1867fd016A40baF83B8e",
+      "owner": "0x5584913423C4C1a3440D1867fd016A40baF83B8e",
+      "beacon": "0xf70d1ed4f62CF3780157B0b421b7E2F45bD0991C",
+      "implementation": "0x977f217887E085D298Cb3819cDAD5A0ee35F29B2",
+      "codeBytes": 295,
+      "circuitsEtched": 1,
+      "transistors": {
+        "contract": "0xF0Ae9Bc0E3deBe4bEf7541c0c47D5f8f0DB3791c",
+        "mintPriceWei": "0",
+        "mintPriceOKB": "0.0",
+        "minted": 8,
+        "supplyCap": 10000,
+        "soldOut": false
+      }
+    },
+    {
+      "index": 486,
+      "address": "0xDf4C2852925495Ae4Ce86e30e3634b0107A20bBa",
+      "name": "Payguard Circuits",
+      "symbol": "PGC",
+      "creator": "0x8bB2886F055fe24c6146b1018420150b3a2286F8",
+      "owner": "0x8bB2886F055fe24c6146b1018420150b3a2286F8",
+      "beacon": "0xf70d1ed4f62CF3780157B0b421b7E2F45bD0991C",
+      "implementation": "0x977f217887E085D298Cb3819cDAD5A0ee35F29B2",
+      "codeBytes": 295,
+      "circuitsEtched": 5,
+      "transistors": {
+        "contract": "0x01cB7FE36C232F90954Bb86d13Ba40CbF8BA8B90",
+        "mintPriceWei": "0",
+        "mintPriceOKB": "0.0",
+        "minted": 630,
+        "supplyCap": 630,
+        "soldOut": true
+      }
+    },
+    {
+      "index": 487,
+      "address": "0x2e69c64F7F19293F407798ceE34D4C47964A5722",
+      "name": "HiLo on Tape",
+      "symbol": "HILO",
+      "creator": "0x111111cAB58E134a2e3EcD8d3Fb72488cf01FEfA",
+      "owner": "0x111111cAB58E134a2e3EcD8d3Fb72488cf01FEfA",
+      "beacon": "0xf70d1ed4f62CF3780157B0b421b7E2F45bD0991C",
+      "implementation": "0x977f217887E085D298Cb3819cDAD5A0ee35F29B2",
+      "codeBytes": 295,
+      "circuitsEtched": 3,
+      "transistors": {
+        "contract": "0x012307b4a7476aD3E685877EcaF4A759565FE91d",
+        "mintPriceWei": "0",
+        "mintPriceOKB": "0.0",
+        "minted": 67,
+        "supplyCap": 67,
+        "soldOut": true
+      }
+    },
+    {
+      "index": 488,
+      "address": "0x0adA09a03FE224348615a8D8aD3c71860298D71f",
+      "name": "HiLo on Tape",
+      "symbol": "HILO",
+      "creator": "0x111111cAB58E134a2e3EcD8d3Fb72488cf01FEfA",
+      "owner": "0x111111cAB58E134a2e3EcD8d3Fb72488cf01FEfA",
+      "beacon": "0xf70d1ed4f62CF3780157B0b421b7E2F45bD0991C",
+      "implementation": "0x977f217887E085D298Cb3819cDAD5A0ee35F29B2",
+      "codeBytes": 295,
+      "circuitsEtched": 0,
+      "transistors": {
+        "contract": "0x980f1Ca97b36e8A4aeBf326893e08407535822ea",
+        "mintPriceWei": "0",
+        "mintPriceOKB": "0.0",
+        "minted": 0,
+        "supplyCap": 67,
+        "soldOut": false
+      }
+    },
+    {
+      "index": 489,
+      "address": "0xc29D42b1Fc443491AB4f8C7006C8552aC767B2a8",
+      "name": "LawChip",
+      "symbol": "LAW",
+      "creator": "0x9232A782356aB526d02962491E999A78B9d26D72",
+      "owner": "0x9232A782356aB526d02962491E999A78B9d26D72",
+      "beacon": "0xf70d1ed4f62CF3780157B0b421b7E2F45bD0991C",
+      "implementation": "0x977f217887E085D298Cb3819cDAD5A0ee35F29B2",
+      "codeBytes": 295,
+      "circuitsEtched": 4,
+      "transistors": {
+        "contract": "0x73738bD1936e2f5B4763B3Bca53A0944e1716952",
+        "mintPriceWei": "0",
+        "mintPriceOKB": "0.0",
+        "minted": 7023,
+        "supplyCap": 10000000,
+        "soldOut": false
+      }
+    },
+    {
+      "index": 490,
+      "address": "0x97eF916F5787B5577fE7Fb874c291694d20f3A8D",
+      "name": "Hop",
+      "symbol": "HOP",
+      "creator": "0xA37a8C08d0324A19893a4B55b376A79d9123aEcb",
+      "owner": "0xA37a8C08d0324A19893a4B55b376A79d9123aEcb",
+      "beacon": "0xf70d1ed4f62CF3780157B0b421b7E2F45bD0991C",
+      "implementation": "0x977f217887E085D298Cb3819cDAD5A0ee35F29B2",
+      "codeBytes": 295,
+      "circuitsEtched": 1,
+      "transistors": {
+        "contract": "0xb529a8e726337950B78a1AFB4F82186a8fAc6caA",
+        "mintPriceWei": "1000",
+        "mintPriceOKB": "0.000000000000001",
+        "minted": 50,
+        "supplyCap": 100000,
+        "soldOut": false
+      }
+    },
+    {
+      "index": 491,
+      "address": "0x4FEF0Bf92732Fb3b8EcD87b6BeB786a8E9BD3155",
+      "name": "DECAP",
+      "symbol": "DECAP",
+      "creator": "0xE914Ca687f22C2f62C9a3eef638E469eED446d1C",
+      "owner": "0xE914Ca687f22C2f62C9a3eef638E469eED446d1C",
+      "beacon": "0xf70d1ed4f62CF3780157B0b421b7E2F45bD0991C",
+      "implementation": "0x977f217887E085D298Cb3819cDAD5A0ee35F29B2",
+      "codeBytes": 295,
+      "circuitsEtched": 7,
+      "transistors": {
+        "contract": "0x089b9724339af8A3b1441ab9459D9449011fa892",
+        "mintPriceWei": "0",
+        "mintPriceOKB": "0.0",
+        "minted": 6843,
+        "supplyCap": 1000000,
         "soldOut": false
       }
     }
